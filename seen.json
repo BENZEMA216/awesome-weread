@@ -4581,5 +4581,18 @@
     "reason": "项目明确指出使用微信读书 Agent Gateway 和 WEREAD_API_KEY，符合收录标准。",
     "category": "workflows",
     "date": "2026-11-28T07:09:27.411Z"
+  },
+  {
+    "repo": "QinGeneral/obsidian-weread-notes",
+    "decision": "accepted",
+    "reason": "项目明确声明基于微信读书官方 Skill 网关和 API Key，并调用官方 gateway endpoint。",
+    "category": "sync",
+    "date": "2026-11-28T19:45:59.773Z"
+  },
+  {
+    "repo": "ShannonChenCHN/weread-epub-style",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-11-28T19:45:59.773Z"
   }
 ]
