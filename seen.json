@@ -4594,5 +4594,24 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-11-28T19:45:59.773Z"
+  },
+  {
+    "repo": "xiixiixixi/glint-reader",
+    "decision": "out_of_scope_llm",
+    "reason": "项目明确说明是参考 CrossMux 的公开协议实现微信读书客户端，而非基于官方 Agent Gateway / API Key。",
+    "category": "none",
+    "date": "2026-11-29T06:41:24.928Z"
+  },
+  {
+    "repo": "WIHATN/weread-reader",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-11-29T06:41:24.928Z"
+  },
+  {
+    "repo": "MadSkittles/airead.koplugin",
+    "decision": "no_readme",
+    "reason": "Failed to fetch README",
+    "date": "2026-11-29T06:41:24.928Z"
   }
 ]
