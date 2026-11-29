@@ -4613,5 +4613,31 @@
     "decision": "no_readme",
     "reason": "Failed to fetch README",
     "date": "2026-11-29T06:41:24.928Z"
+  },
+  {
+    "repo": "TimmySheep/weread-desktop",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-11-29T20:13:08.382Z"
+  },
+  {
+    "repo": "robinhoo1973/InkBridge",
+    "decision": "out_of_scope_llm",
+    "reason": "项目明确指出其微信读书接口为非官方，且依赖于非官方的 weread-omni 库，不符合基于官方 Agent Gateway / API Key 的收录标准。",
+    "category": "none",
+    "date": "2026-11-29T20:13:08.382Z"
+  },
+  {
+    "repo": "Awaker-OTE/readingspace-dsh",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-11-29T20:13:08.382Z"
+  },
+  {
+    "repo": "Usemaster/weread-forge",
+    "decision": "out_of_scope_llm",
+    "reason": "项目主要功能是电子书格式转换，WEREAD_API_KEY 仅用于同步命令中的书架核验，不符合基于官方 Agent Gateway / API Key 构建的核心标准。",
+    "category": "none",
+    "date": "2026-11-29T20:13:08.382Z"
   }
 ]
