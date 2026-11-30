@@ -4639,5 +4639,23 @@
     "reason": "项目主要功能是电子书格式转换，WEREAD_API_KEY 仅用于同步命令中的书架核验，不符合基于官方 Agent Gateway / API Key 构建的核心标准。",
     "category": "none",
     "date": "2026-11-29T20:13:08.382Z"
+  },
+  {
+    "repo": "folio-dev-io/kindle-sy69jl-weread",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-11-30T07:23:07.267Z"
+  },
+  {
+    "repo": "wangff-0316/BuzhiNote",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-11-30T07:23:07.267Z"
+  },
+  {
+    "repo": "wann1216/weread-auto-reader",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-11-30T07:23:07.267Z"
   }
 ]
