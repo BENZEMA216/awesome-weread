@@ -4657,5 +4657,11 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-11-30T07:23:07.267Z"
+  },
+  {
+    "repo": "robinhoo1973/go-weread",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-01T01:33:31.449Z"
   }
 ]
