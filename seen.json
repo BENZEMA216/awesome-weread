@@ -4663,5 +4663,29 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-01T01:33:31.449Z"
+  },
+  {
+    "repo": "jugu513/weread-personal",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-02T01:47:45.970Z"
+  },
+  {
+    "repo": "JerryJiang900826/weread-library",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-02T01:47:45.970Z"
+  },
+  {
+    "repo": "lixinzhi233-tech/kindle-kt7-vera-weread-guide",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-02T01:47:45.970Z"
+  },
+  {
+    "repo": "wangjiahao111/weread-moyu",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-02T01:47:45.970Z"
   }
 ]
