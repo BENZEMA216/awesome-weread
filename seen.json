@@ -4687,5 +4687,60 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-02T01:47:45.970Z"
+  },
+  {
+    "repo": "yixi86723-max/weread-notes",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-03T06:43:22.729Z"
+  },
+  {
+    "repo": "QingShan-Xu/noctua",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-03T06:43:22.729Z"
+  },
+  {
+    "repo": "waynegwo0418-eng/weread-flow",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-03T06:43:22.729Z"
+  },
+  {
+    "repo": "Shaw1988/WeReadbyShaw",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-03T06:43:22.729Z"
+  },
+  {
+    "repo": "boninglyu-code/dsh-weread-dock",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-03T06:43:22.729Z"
+  },
+  {
+    "repo": "fightingliumeng/reading-universe",
+    "decision": "accepted",
+    "reason": "项目基于微信读书官方 API Key 和 Skill 标准构建",
+    "category": "skill-bundles",
+    "date": "2026-12-03T06:43:22.729Z"
+  },
+  {
+    "repo": "Haoo-7/epub-fixup",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-03T06:43:22.729Z"
+  },
+  {
+    "repo": "kkduter/weread-desktop",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-03T06:43:22.729Z"
+  },
+  {
+    "repo": "dchengLab/we-mp-rss-monitor",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-03T06:43:22.729Z"
   }
 ]
