@@ -4780,5 +4780,11 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-04T07:38:48.140Z"
+  },
+  {
+    "repo": "hlk19980333-glitch/WeRead",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-04T20:33:22.570Z"
   }
 ]
