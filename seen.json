@@ -4742,5 +4742,43 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-03T06:43:22.729Z"
+  },
+  {
+    "repo": "Z-Tracy/weread-companion",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-04T07:38:48.140Z"
+  },
+  {
+    "repo": "hyc3z/weread-ai-companion",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-04T07:38:48.140Z"
+  },
+  {
+    "repo": "e7h4nw4n9/weread-cli",
+    "decision": "out_of_scope_llm",
+    "reason": "该项目是基于扫码登录和网页会话的终端阅读器（TUI），并非基于官方 Agent Gateway / API Key (wrk- 格式) 构建。",
+    "category": "none",
+    "date": "2026-12-04T07:38:48.140Z"
+  },
+  {
+    "repo": "ztcsnail/reading-skills",
+    "decision": "accepted",
+    "reason": "基于官方 WEREAD_API_KEY (wrk-) 与官方 Skill 构建的 Agent Skill 包",
+    "category": "skill-bundles",
+    "date": "2026-12-04T07:38:48.140Z"
+  },
+  {
+    "repo": "zwh618/AirPage",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-04T07:38:48.140Z"
+  },
+  {
+    "repo": "MadSkittles/miuread-koreader",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-04T07:38:48.140Z"
   }
 ]
