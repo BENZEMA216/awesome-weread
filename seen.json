@@ -4804,5 +4804,11 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-05T06:58:15.039Z"
+  },
+  {
+    "repo": "Andy0526/weread-douban",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-05T20:09:09.970Z"
   }
 ]
