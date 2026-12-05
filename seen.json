@@ -4786,5 +4786,23 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-04T20:33:22.570Z"
+  },
+  {
+    "repo": "0xmatrix0/weread-voyage",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-05T06:58:15.039Z"
+  },
+  {
+    "repo": "songsh/zlib-weread-plugin",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-05T06:58:15.039Z"
+  },
+  {
+    "repo": "songsh/zlib-weread",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-05T06:58:15.039Z"
   }
 ]
