@@ -4816,5 +4816,38 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-06T06:48:37.892Z"
+  },
+  {
+    "repo": "pIoneer0104/weread-reading-report",
+    "decision": "accepted",
+    "reason": "使用官方 WEREAD_API_KEY 及微信读书 Agent API 构建阅读画像报告应用",
+    "category": "workflows",
+    "date": "2026-12-06T20:09:45.108Z"
+  },
+  {
+    "repo": "shuailiu-ai/weread-echoes",
+    "decision": "accepted",
+    "reason": "基于官方 wrk- 密钥和 Agent Skill 规范开发，符合收录标准",
+    "category": "skill-bundles",
+    "date": "2026-12-06T20:09:45.108Z"
+  },
+  {
+    "repo": "JustDeming/kindle-pw6-weread-rust",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-06T20:09:45.108Z"
+  },
+  {
+    "repo": "hbrzbj/wx-weread-mp",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-06T20:09:45.108Z"
+  },
+  {
+    "repo": "Masque423/siyuan-plugin-weread-dashboard",
+    "decision": "accepted",
+    "reason": "基于官方 Skill / API Key (wrk-) 构建的思源笔记微信读书看板插件",
+    "category": "widgets",
+    "date": "2026-12-06T20:09:45.108Z"
   }
 ]
