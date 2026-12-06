@@ -4810,5 +4810,11 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-05T20:09:09.970Z"
+  },
+  {
+    "repo": "Ryderwe/astro-slate",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-06T06:48:37.892Z"
   }
 ]
