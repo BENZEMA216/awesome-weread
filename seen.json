@@ -4849,5 +4849,11 @@
     "reason": "基于官方 Skill / API Key (wrk-) 构建的思源笔记微信读书看板插件",
     "category": "widgets",
     "date": "2026-12-06T20:09:45.108Z"
+  },
+  {
+    "repo": "chess99/weread-classroom",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-07T07:19:34.562Z"
   }
 ]
