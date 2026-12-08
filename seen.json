@@ -4879,5 +4879,24 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-08T01:39:32.726Z"
+  },
+  {
+    "repo": "clovv-tinypanda/weread-english-translator",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-08T17:56:34.349Z"
+  },
+  {
+    "repo": "zhangdehua79/gongdu",
+    "decision": "accepted",
+    "reason": "项目支持通过微信读书官方 API Key（wrk-xxxx）接入微信读书生态并同步数据，符合收录标准",
+    "category": "workflows",
+    "date": "2026-12-08T17:56:34.349Z"
+  },
+  {
+    "repo": "zoeyzhang233666/weread-chapter-copy",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-08T17:56:34.349Z"
   }
 ]
