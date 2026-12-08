@@ -4855,5 +4855,29 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-07T07:19:34.562Z"
+  },
+  {
+    "repo": "Sggg5/WeReadVR",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-08T01:39:32.726Z"
+  },
+  {
+    "repo": "iamzhangjinpeng/zdroid-kpw4",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-08T01:39:32.726Z"
+  },
+  {
+    "repo": "kadaliao/wereader.koplugin",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-08T01:39:32.726Z"
+  },
+  {
+    "repo": "zhpencil/install-weread-to-kindle",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-08T01:39:32.726Z"
   }
 ]
