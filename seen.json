@@ -4898,5 +4898,42 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-08T17:56:34.349Z"
+  },
+  {
+    "repo": "seaneasysaid/VeraDroid-Libra2-mini",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-09T20:19:41.695Z"
+  },
+  {
+    "repo": "zhangerdong20030514/WxReader-CatalogFix",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-09T20:19:41.695Z"
+  },
+  {
+    "repo": "gaofeng21cn/kindle-pilot",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-09T20:19:41.695Z"
+  },
+  {
+    "repo": "zjz1012/weread-banana",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-09T20:19:41.695Z"
+  },
+  {
+    "repo": "QuietlyExplore/weread-skill-test2",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-09T20:19:41.695Z"
+  },
+  {
+    "repo": "TomoMakes/douban-weread",
+    "decision": "accepted",
+    "reason": "项目明确要求配置微信读书官方 WEREAD_API_KEY (wrk- 格式) 并作为 Agent Skill 运行。",
+    "category": "skill-bundles",
+    "date": "2026-12-09T20:19:41.695Z"
   }
 ]
