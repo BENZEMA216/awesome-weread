@@ -4935,5 +4935,30 @@
     "reason": "项目明确要求配置微信读书官方 WEREAD_API_KEY (wrk- 格式) 并作为 Agent Skill 运行。",
     "category": "skill-bundles",
     "date": "2026-12-09T20:19:41.695Z"
+  },
+  {
+    "repo": "hyqskevin/weread-mp",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-10T13:55:02.723Z"
+  },
+  {
+    "repo": "Europa2061/weread-reading-report",
+    "decision": "accepted",
+    "reason": "项目基于微信读书官方 Skill 与 WEREAD_API_KEY 构建个人阅读分析看板。",
+    "category": "skill-bundles",
+    "date": "2026-12-10T13:55:02.723Z"
+  },
+  {
+    "repo": "crownclowngx/weread-mac-to-epub",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-10T13:55:02.723Z"
+  },
+  {
+    "repo": "robinhoo1973/go-weread-epub",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-10T13:55:02.723Z"
   }
 ]
