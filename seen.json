@@ -4960,5 +4960,18 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-10T13:55:02.723Z"
+  },
+  {
+    "repo": "SculptureTime/WxReadNext",
+    "decision": "accepted",
+    "reason": "项目支持官方 WEREAD_API_KEY 环境变量及微信读书 Skill 接口进行数据查询。",
+    "category": "workflows",
+    "date": "2026-12-11T09:01:28.790Z"
+  },
+  {
+    "repo": "guqihao-7/openidea-weread",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-11T09:01:28.790Z"
   }
 ]
