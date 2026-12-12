@@ -4979,5 +4979,11 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-12T05:33:54.324Z"
+  },
+  {
+    "repo": "innerfind/Orca-Weread",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-12T21:52:01.318Z"
   }
 ]
