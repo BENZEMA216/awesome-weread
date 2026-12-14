@@ -4985,5 +4985,17 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-12T21:52:01.318Z"
+  },
+  {
+    "repo": "JustDeming/kindle-pw6-weread-android",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-14T07:32:24.660Z"
+  },
+  {
+    "repo": "lenon1007/mirror-read",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-14T07:32:24.660Z"
   }
 ]
