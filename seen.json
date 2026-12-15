@@ -4997,5 +4997,57 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-14T07:32:24.660Z"
+  },
+  {
+    "repo": "nanaiocom/WxReadNext",
+    "decision": "accepted",
+    "reason": "项目明确使用官方 WEREAD_API_KEY 进行阅读数据查询",
+    "category": "workflows",
+    "date": "2026-12-15T09:51:13.103Z"
+  },
+  {
+    "repo": "hshdbbxjwi/weread-bridge",
+    "decision": "accepted",
+    "reason": "项目使用 `wrk-` 开头的 API Key，并调用了微信读书官方网关 `https://i.weread.qq.com/api/agent/gateway`。",
+    "category": "clis",
+    "date": "2026-12-15T09:51:13.103Z"
+  },
+  {
+    "repo": "ernestsahakyanux-hash/We-Read-Lab-Reports",
+    "decision": "no_readme",
+    "reason": "Failed to fetch README",
+    "date": "2026-12-15T09:51:13.103Z"
+  },
+  {
+    "repo": "return0-29/weread-sync.koplugin",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-15T09:51:13.103Z"
+  },
+  {
+    "repo": "grdxyxy/tv6-weread",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-15T09:51:13.103Z"
+  },
+  {
+    "repo": "sunzihu/weread-site",
+    "decision": "accepted",
+    "reason": "基于微信读书官方 Agent 网关构建的个人阅读看板，使用 API Key 鉴权。",
+    "category": "widgets",
+    "date": "2026-12-15T09:51:13.103Z"
+  },
+  {
+    "repo": "90zm/WeRead-Prompt-Guide",
+    "decision": "accepted",
+    "reason": "项目明确基于腾讯微信读书官方 Agent Gateway (https://i.weread.qq.com/api/agent/gateway) 及官方 Skill 开发。",
+    "category": "workflows",
+    "date": "2026-12-15T09:51:13.103Z"
+  },
+  {
+    "repo": "wwweimuqing-web/weread-remote",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-15T09:51:13.103Z"
   }
 ]
