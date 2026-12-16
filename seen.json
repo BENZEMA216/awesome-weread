@@ -5049,5 +5049,11 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-15T09:51:13.103Z"
+  },
+  {
+    "repo": "PeijinZhao/rizhi",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-16T23:53:11.644Z"
   }
 ]
