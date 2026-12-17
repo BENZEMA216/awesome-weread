@@ -5055,5 +5055,17 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-16T23:53:11.644Z"
+  },
+  {
+    "repo": "pupu31415926-ux/weread-styler",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-17T05:19:31.182Z"
+  },
+  {
+    "repo": "Johnny0song/weread-books",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-17T05:19:31.182Z"
   }
 ]
