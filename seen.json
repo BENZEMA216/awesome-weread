@@ -5086,5 +5086,17 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-19T11:43:56.381Z"
+  },
+  {
+    "repo": "sysuyep/commonplace",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-19T21:02:24.712Z"
+  },
+  {
+    "repo": "iamzhangjinpeng/kindle-weread-web",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-19T21:02:24.712Z"
   }
 ]
