@@ -5074,5 +5074,17 @@
     "reason": "使用 WEREAD_API_KEY 及 wrk- 格式官方 API Key 构建",
     "category": "widgets",
     "date": "2026-12-17T12:42:05.357Z"
+  },
+  {
+    "repo": "sysuyep/reading-synthesis",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-19T11:43:56.381Z"
+  },
+  {
+    "repo": "stutiredboy/WeReadMac",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-19T11:43:56.381Z"
   }
 ]
