@@ -5098,5 +5098,17 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-19T21:02:24.712Z"
+  },
+  {
+    "repo": "1491099376a-del/weread-paper-theme",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-20T04:26:24.130Z"
+  },
+  {
+    "repo": "Alanaktion/weread",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-20T04:26:24.130Z"
   }
 ]
