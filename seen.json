@@ -5110,5 +5110,17 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-20T04:26:24.130Z"
+  },
+  {
+    "repo": "Tristan0929/BookNote-Studio",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-20T11:51:26.186Z"
+  },
+  {
+    "repo": "anvajhhf/wx-read-fixed",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-20T11:51:26.186Z"
   }
 ]
