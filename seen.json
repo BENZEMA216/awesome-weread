@@ -5128,5 +5128,30 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-21T04:52:45.430Z"
+  },
+  {
+    "repo": "27Aaron/PeraPera",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-21T14:42:52.133Z"
+  },
+  {
+    "repo": "wfles/kindle-weread-web-enhanced",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-21T14:42:52.133Z"
+  },
+  {
+    "repo": "ryzencool/atomd-weread-sync",
+    "decision": "accepted",
+    "reason": "项目基于微信读书官方 API Key 构建，符合收录标准",
+    "category": "sync",
+    "date": "2026-12-21T14:42:52.133Z"
+  },
+  {
+    "repo": "songuu/readTrail",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-21T14:42:52.133Z"
   }
 ]
