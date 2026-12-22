@@ -5159,5 +5159,42 @@
     "decision": "no_readme",
     "reason": "Failed to fetch README",
     "date": "2026-12-22T00:15:24.318Z"
+  },
+  {
+    "repo": "E9C50/kindle-inkos",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-22T13:45:01.062Z"
+  },
+  {
+    "repo": "lqhl/WeRead-to-Readwise",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-22T13:45:01.062Z"
+  },
+  {
+    "repo": "AntarcticBearHKL/yah-reader-mobile",
+    "decision": "out_of_scope_llm",
+    "reason": "这是一个基于 React Native 开发的独立移动端阅读器应用，并非基于 2026-05-17 发布的官方 Agent Gateway / API Key 构建的 Skill、Workflow 或 MCP 服务。",
+    "category": "none",
+    "date": "2026-12-22T13:45:01.062Z"
+  },
+  {
+    "repo": "CyanCat22/ebook-mcp",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-22T13:45:01.062Z"
+  },
+  {
+    "repo": "deepfry666/jvideo",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-22T13:45:01.062Z"
+  },
+  {
+    "repo": "nostalgia0928/weread-juejin-skin",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-22T13:45:01.062Z"
   }
 ]
