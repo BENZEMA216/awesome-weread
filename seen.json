@@ -5196,5 +5196,18 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-22T13:45:01.062Z"
+  },
+  {
+    "repo": "XueweiW-21/what_weread",
+    "decision": "accepted",
+    "reason": "项目基于微信读书官方 API Key (WEREAD_API_KEY) 和 Skill 机制构建，符合收录标准。",
+    "category": "skill-bundles",
+    "date": "2026-12-22T22:51:55.386Z"
+  },
+  {
+    "repo": "adonisly/weread-stylus",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-22T22:51:55.386Z"
   }
 ]
