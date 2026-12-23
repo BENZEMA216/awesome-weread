@@ -5216,5 +5216,11 @@
     "reason": "基于官方 Skill / API Key 机制将微信读书同步到 Forsion 数据库",
     "category": "sync",
     "date": "2026-12-23T05:30:44.988Z"
+  },
+  {
+    "repo": "Steooenwolf-666/weread-mobile-epub",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-23T13:26:19.496Z"
   }
 ]
