@@ -5222,5 +5222,11 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-23T13:26:19.496Z"
+  },
+  {
+    "repo": "Ckone-two/Koboweread-Sage",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-23T22:43:28.382Z"
   }
 ]
