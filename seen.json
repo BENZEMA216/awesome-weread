@@ -5234,5 +5234,36 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-24T05:34:59.247Z"
+  },
+  {
+    "repo": "BoomRyder/WeRead-Thief",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-25T13:24:14.817Z"
+  },
+  {
+    "repo": "mindbeta/logseq-plugin-weread-sync",
+    "decision": "accepted",
+    "reason": "该仓库是一个基于微信读书官方 Agent Gateway / API Key (wrk-...) 构建的 Logseq 插件，用于同步笔记。",
+    "category": "sync",
+    "date": "2026-12-25T13:24:14.817Z"
+  },
+  {
+    "repo": "yibeigen/WeChat-Publisher",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-25T13:24:14.817Z"
+  },
+  {
+    "repo": "zzd6436643/weread-with-bot",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-25T13:24:14.817Z"
+  },
+  {
+    "repo": "Fewfy/weread-extension",
+    "decision": "no_readme",
+    "reason": "Failed to fetch README",
+    "date": "2026-12-25T13:24:14.817Z"
   }
 ]
