@@ -5271,5 +5271,11 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-25T22:38:23.106Z"
+  },
+  {
+    "repo": "keru-s/ebook-remaster",
+    "decision": "no_readme",
+    "reason": "Failed to fetch README",
+    "date": "2026-12-26T12:42:45.332Z"
   }
 ]
