@@ -5301,5 +5301,24 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-27T12:54:26.878Z"
+  },
+  {
+    "repo": "arale917/wechat-rss-minimal",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-27T21:59:33.461Z"
+  },
+  {
+    "repo": "ZeroLabOS/weread-flywheel",
+    "decision": "accepted",
+    "reason": "基于 2026 年微信读书官方 API Key 和 Agent Skill 构建的 Skill 包",
+    "category": "skill-bundles",
+    "date": "2026-12-27T21:59:33.461Z"
+  },
+  {
+    "repo": "chun32101/shiwen",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-27T21:59:33.461Z"
   }
 ]
