@@ -5277,5 +5277,29 @@
     "decision": "no_readme",
     "reason": "Failed to fetch README",
     "date": "2026-12-26T12:42:45.332Z"
+  },
+  {
+    "repo": "HeBtcd/weread-headless",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-27T12:54:26.878Z"
+  },
+  {
+    "repo": "PerryLink/dsh-read-inbox",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-27T12:54:26.878Z"
+  },
+  {
+    "repo": "PseudoPower/weread-firmware",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-27T12:54:26.878Z"
+  },
+  {
+    "repo": "GraSui/WeReadDownloader-PWA",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-27T12:54:26.878Z"
   }
 ]
