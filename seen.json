@@ -5326,5 +5326,51 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-28T05:38:34.175Z"
+  },
+  {
+    "repo": "xiaowang018/weread-annual-summary",
+    "decision": "accepted",
+    "reason": "基于官方 WEREAD_API_KEY 环境变量构建的年度总结 Skill 包",
+    "category": "skill-bundles",
+    "date": "2026-12-28T16:00:27.388Z"
+  },
+  {
+    "repo": "gap-17/weread-reading-observatory",
+    "decision": "no_readme",
+    "reason": "Failed to fetch README",
+    "date": "2026-12-28T16:00:27.388Z"
+  },
+  {
+    "repo": "yliu117056954101-sketch/wereadCraft",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-28T16:00:27.388Z"
+  },
+  {
+    "repo": "pablocalpal/zlib",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-28T16:00:27.388Z"
+  },
+  {
+    "repo": "camille1874/WeRead-Five-Year-Report",
+    "decision": "accepted",
+    "reason": "基于官方 Skill / 官方 Agent Gateway 生成微信读书五年报告",
+    "category": "widgets",
+    "date": "2026-12-28T16:00:27.388Z"
+  },
+  {
+    "repo": "cyr480480/study-tracker",
+    "decision": "accepted",
+    "reason": "项目支持通过官方 API Key 同步微信读书数据，符合收录标准。",
+    "category": "sync",
+    "date": "2026-12-28T16:00:27.388Z"
+  },
+  {
+    "repo": "iamkentzhu/weread-mcp",
+    "decision": "accepted",
+    "reason": "项目明确基于微信读书官方 Agent Gateway，并要求使用 wrk-... 格式的 API Key。",
+    "category": "mcp-servers",
+    "date": "2026-12-28T16:00:27.388Z"
   }
 ]
