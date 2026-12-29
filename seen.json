@@ -5385,5 +5385,32 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-29T01:37:39.363Z"
+  },
+  {
+    "repo": "woaijiyu/YueCun-WeReadDownloader-Android",
+    "decision": "out_of_scope_llm",
+    "reason": "该项目是一个Android端复刻版微信读书下载工具，主要基于Cookie和扫码登录方式，不符合基于官方2026年发布的Agent Gateway / API Key (wrk-格式)的收录标准。",
+    "category": "none",
+    "date": "2026-12-29T14:46:50.793Z"
+  },
+  {
+    "repo": "1012769002/weread-edge-plus",
+    "decision": "accepted",
+    "reason": "项目基于微信读书官方 Agent Gateway 及 API Key 构建，符合收录标准。",
+    "category": "widgets",
+    "date": "2026-12-29T14:46:50.793Z"
+  },
+  {
+    "repo": "CengSin/weread_ai_pair",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-29T14:46:50.793Z"
+  },
+  {
+    "repo": "grapeOS/weread-annual-report",
+    "decision": "accepted",
+    "reason": "基于官方 Agent Skill 标准与 WEREAD_API_KEY 构建",
+    "category": "skill-bundles",
+    "date": "2026-12-29T14:46:50.793Z"
   }
 ]
