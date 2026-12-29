@@ -5372,5 +5372,18 @@
     "reason": "项目明确基于微信读书官方 Agent Gateway，并要求使用 wrk-... 格式的 API Key。",
     "category": "mcp-servers",
     "date": "2026-12-28T16:00:27.388Z"
+  },
+  {
+    "repo": "Bli18/weread-atlas",
+    "decision": "accepted",
+    "reason": "项目基于微信读书官方 API Key 构建并获取数据，符合收录标准。",
+    "category": "widgets",
+    "date": "2026-12-29T01:37:39.363Z"
+  },
+  {
+    "repo": "LaoshiQQ/weread-bridge",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-29T01:37:39.363Z"
   }
 ]
