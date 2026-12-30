@@ -5437,5 +5437,57 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-30T05:43:22.833Z"
+  },
+  {
+    "repo": "phyasiko/wxread_y",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-30T13:54:50.127Z"
+  },
+  {
+    "repo": "phyasiko/wxread",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-30T13:54:50.127Z"
+  },
+  {
+    "repo": "shuo0007/wxread-auto",
+    "decision": "out_of_scope_llm",
+    "reason": "该项目属于自主逆向微信读书协议并模拟心跳的传统挂机/刷时长脚本，并非基于 2026 年微信读书官方 Agent Gateway / API Key 构建。",
+    "category": "none",
+    "date": "2026-12-30T13:54:50.127Z"
+  },
+  {
+    "repo": "jeremyliew7/zotero-weread-plugin",
+    "decision": "accepted",
+    "reason": "支持通过 WEREAD_API_KEY 环境变量或 API Key 连接微信读书服务",
+    "category": "sync",
+    "date": "2026-12-30T13:54:50.127Z"
+  },
+  {
+    "repo": "a1525331/weread-obsidian",
+    "decision": "accepted",
+    "reason": "基于官方 wrk- API Key 和官方 Agent Gateway 构建，用于将微信读书数据同步到 Obsidian。",
+    "category": "sync",
+    "date": "2026-12-30T13:54:50.127Z"
+  },
+  {
+    "repo": "yyang2007/ima-organize-public",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-30T13:54:50.127Z"
+  },
+  {
+    "repo": "Molinscdsd/weread-insight",
+    "decision": "accepted",
+    "reason": "项目基于微信读书 2026 年官方 Agent Gateway / API Key（WEREAD_API_KEY, wrk- 格式）构建 Skill",
+    "category": "skill-bundles",
+    "date": "2026-12-30T13:54:50.127Z"
+  },
+  {
+    "repo": "vibecodingplayer/weread-bot",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-30T13:54:50.127Z"
   }
 ]
