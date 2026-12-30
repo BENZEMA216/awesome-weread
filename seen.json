@@ -5412,5 +5412,30 @@
     "reason": "基于官方 Agent Skill 标准与 WEREAD_API_KEY 构建",
     "category": "skill-bundles",
     "date": "2026-12-29T14:46:50.793Z"
+  },
+  {
+    "repo": "Chan-Ge/kpw2-weread-web-optimized",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-30T05:43:22.833Z"
+  },
+  {
+    "repo": "joyzzzz4/weread-yearbook",
+    "decision": "accepted",
+    "reason": "项目基于微信读书官方 Skill 和 API Key 构建，用于生成阅读年报。",
+    "category": "workflows",
+    "date": "2026-12-30T05:43:22.833Z"
+  },
+  {
+    "repo": "PseudoPower/eink-firmware",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-30T05:43:22.833Z"
+  },
+  {
+    "repo": "PseudoPower/weread-app",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-30T05:43:22.833Z"
   }
 ]
