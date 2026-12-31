@@ -5489,5 +5489,12 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2026-12-30T13:54:50.127Z"
+  },
+  {
+    "repo": "Bli18/weread-passport",
+    "decision": "accepted",
+    "reason": "基于官方 WeRead API key (wrk- 格式/官方 skill 体系) 构建的年度总结工具",
+    "category": "widgets",
+    "date": "2026-12-31T05:44:45.306Z"
   }
 ]
