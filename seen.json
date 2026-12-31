@@ -5496,5 +5496,25 @@
     "reason": "基于官方 WeRead API key (wrk- 格式/官方 skill 体系) 构建的年度总结工具",
     "category": "widgets",
     "date": "2026-12-31T05:44:45.306Z"
+  },
+  {
+    "repo": "troyec/kindle-weread-fullscreen",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2026-12-31T14:08:42.257Z"
+  },
+  {
+    "repo": "AsahiWys/weread-ai-outline-exporter",
+    "decision": "out_of_scope_llm",
+    "reason": "使用浏览器 Cookie 抓取网页版接口，而非基于官方 Agent Gateway / API Key。",
+    "category": "none",
+    "date": "2026-12-31T14:08:42.257Z"
+  },
+  {
+    "repo": "x6ncraft/halfstep",
+    "decision": "accepted",
+    "reason": "项目包含内置的微信读书 API 同步脚本，支持通过官方授权接口与微信读书书架打通。",
+    "category": "workflows",
+    "date": "2026-12-31T14:08:42.257Z"
   }
 ]
