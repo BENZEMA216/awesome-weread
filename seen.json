@@ -5516,5 +5516,11 @@
     "reason": "项目包含内置的微信读书 API 同步脚本，支持通过官方授权接口与微信读书书架打通。",
     "category": "workflows",
     "date": "2026-12-31T14:08:42.257Z"
+  },
+  {
+    "repo": "HurleyWong/zlib-android",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2027-01-01T06:04:30.071Z"
   }
 ]
