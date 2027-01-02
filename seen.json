@@ -5522,5 +5522,23 @@
     "decision": "out_of_scope_keyword",
     "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
     "date": "2027-01-01T06:04:30.071Z"
+  },
+  {
+    "repo": "Heilampanng/WPS-WeRead",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2027-01-02T05:34:36.747Z"
+  },
+  {
+    "repo": "LetMeSavor/RuyiUserScript",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2027-01-02T05:34:36.747Z"
+  },
+  {
+    "repo": "shichen35/weread-daily-read",
+    "decision": "out_of_scope_keyword",
+    "reason": "README 未提及官方 Skill / Agent Gateway / API Key",
+    "date": "2027-01-02T05:34:36.747Z"
   }
 ]
